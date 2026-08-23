@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+mkdir -p general
+cp $HOME/.bashrc general
+cp $HOME/.aliases general
+cp $HOME/.nanorc general
+
+#laisser en bas du fichier 
+#pour tout déplacer dans GitHub
+git add * 
+git commit -m "commit message"
+git push
