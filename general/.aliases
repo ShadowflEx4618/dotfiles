@@ -6,9 +6,10 @@ alias en=enable
 alias pwo=poweroff
 alias mu="env LD_PRELOAD=/usr/local/lib/spotify-adblock.so spotify"
 alias cps="nano ~/.config/cosmic/com.system76.CosmicSettings.Shortcuts/v1/custom"
-
+alias dys="discord --enable-features=UseOzonePlatform --ozone-plateform=wayland"
 
 # Error correcting aliases
 alias car="cat"
 alias mi=mu
-
+alias dis=dys
+alias pxo=pwo
