@@ -4,6 +4,9 @@ alias rl="source ~/.bashrc"
 alias rb=reboot
 alias en=enable
 alias pwo=poweroff
+alias up="sudo apt update"
+alias ug="sudo apt upgrade"
+alias upg="sudo apt update && sudo apt upgrade"
 alias mu="env LD_PRELOAD=/usr/local/lib/spotify-adblock.so spotify"
 alias cps="nano ~/.config/cosmic/com.system76.CosmicSettings.Shortcuts/v1/custom"
 alias dys="discord --enable-features=UseOzonePlatform --ozone-plateform=wayland"
