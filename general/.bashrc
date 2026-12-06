@@ -112,7 +112,7 @@ fi
 
 # mes alias
 [[ -f ~/.aliases   ]] && . "$HOME/.aliases"
-
+alias ip="ip --color"
 
 #echo -e '\e[36m'
 
