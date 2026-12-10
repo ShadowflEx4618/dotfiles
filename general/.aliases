@@ -1,18 +1,18 @@
 alias e=exit
 alias c=clear
 alias rl="source ~/.bashrc"
-alias rb=reboot
+alias rb="sudo reboot"
 alias en=enable
-alias pwo=poweroff
+alias pwo="sudo poweroff"
 alias up="sudo apt update"
 alias ug="sudo apt upgrade"
 alias upg="sudo apt update && sudo apt upgrade"
-alias mu="env LD_PRELOAD=/usr/local/lib/spotify-adblock.so spotify"
-alias cps="nano ~/.config/cosmic/com.system76.CosmicSettings.Shortcuts/v1/custom"
-alias dys="discord --enable-features=UseOzonePlatform --ozone-plateform=wayland"
+# alias mu="env LD_PRELOAD=/usr/local/lib/spotify-adblock.so spotify"
+# alias cps="nano ~/.config/cosmic/com.system76.CosmicSettings.Shortcuts/v1/custom"
+# alias dys="discord --enable-features=UseOzonePlatform --ozone-plateform=wayland"
 
 # Error correcting aliases
 alias car="cat"
-alias mi=mu
-alias dis=dys
+# alias mi=mu
+# alias dis=dys
 alias pxo=pwo
